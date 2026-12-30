@@ -3,7 +3,10 @@ import { Metadata } from 'next';
 import SideNav from '@/app/ui/dashboard/sidenav';
 
 export const metadata: Metadata = {
-  title: 'Invoices',
+  title: {
+    template: '%s | Acme Dasboard',
+    default: 'Acme Dashboard',
+  },
 };
 
 export default function Layout({
